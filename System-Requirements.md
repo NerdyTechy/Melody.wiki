@@ -4,7 +4,7 @@ In order to function correctly, Melody requires some basic things. Make sure you
 * A minimum of 500MB RAM
 * A minimum of 500MB Storage
 * An internet connection
-* Node.js version 12
+* Node.js version 16
 
 ### Recommended
 * 1GB RAM
