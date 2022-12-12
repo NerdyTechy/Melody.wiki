@@ -1,0 +1,7 @@
+If you're feeling like trying out some new Melody features before they're deemed stable enough to be in the main branch, you can check out the other branches of the repository to get early access to them.
+
+It's worth a quick disclaimer that these features are in their own branch for a reason, and that they are most certainly not stable. If you just want a stable bot, stick to the main branch of the repository. The beta branches are purely there for our development, and shouldn't be trusted in a production environment. With that being said, if you find a problem with something in a beta branch, feel free to open an issue about it - We might not know about it!
+
+### Current Beta Branches
+* **beta** - This branch is where all non-major features are developed. The code is written, the changes are pushed to this branch, then our test bot pulls from this branch for testing. Once the features have been tested, and all the bugs have been squashed, a pull request is made and it's merged back into the master branch.
+* **webui-beta** - This branch is **EXTREMELY UNSTABLE** and is essentially the development ground for a whole new version of Melody. This branch is where we are developing a web interface to control the music being played with the bot. We don't recommend you bother testing this branch at the moment, as it is being updated almost daily. Once the majority of the main development is done, and updates are pushed to it less frequently, we will then start recommending people who would like to bug test Melody to use this branch.
