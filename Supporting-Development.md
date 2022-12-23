@@ -7,6 +7,11 @@ If you would like to support Melody financially, you can choose whichever option
 * [Donate to me through Stripe](https://techy.lol/stripe)
 * [Use my Revivenode affiliate link](https://techy.lol/revivenode)
 
+### Support Melody for Free
+If you don't want to, or can't support Melody financially, you can choose one of the following options to support Melody.
+* Star the project on GitHub
+* Contribute to the project
+
 ### Support Melody by Contributing
 If you would like to support Melody by contributing to the codebase, please read the [CONTRIBUTING.md](https://github.com/NerdyTechy/Melody/blob/master/CONTRIBUTING.md) file.
 
