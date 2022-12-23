@@ -4,6 +4,7 @@
 ## Installation & Setup
 * [Hosting Requirements](https://github.com/NerdyTechy/Melody/wiki/System-Requirements)
 * [Custom Emojis](https://github.com/NerdyTechy/Melody/wiki/Using-Melody's-Custom-Emojis)
+* [Configuration](https://github.com/NerdyTechy/Melody/wiki/Configuration)
 
 ## Additional Information
 * [Analytics & Telemetry](https://github.com/NerdyTechy/Melody/wiki/Analytics)
