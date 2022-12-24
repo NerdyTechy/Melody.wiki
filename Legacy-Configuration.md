@@ -1,3 +1,5 @@
+> **NOTE:** This page refers to the legacy JSON configuration file. Please use [the updated page](https://github.com/NerdyTechy/Melody/wiki/Configuration) for the YML configuration file.
+
 ### Default Configuration File
 ```json
 {
