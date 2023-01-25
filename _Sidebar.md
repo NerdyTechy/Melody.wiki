@@ -5,6 +5,7 @@
 * [Hosting Requirements](https://github.com/NerdyTechy/Melody/wiki/System-Requirements)
 * [Custom Emojis](https://github.com/NerdyTechy/Melody/wiki/Using-Custom-Emojis)
 * [Configuration](https://github.com/NerdyTechy/Melody/wiki/Configuration)
+* [Common Issues](https://github.com/NerdyTechy/Melody/wiki/Common-Issues)
 
 ## Additional Information
 * [Analytics & Telemetry](https://github.com/NerdyTechy/Melody/wiki/Analytics)
