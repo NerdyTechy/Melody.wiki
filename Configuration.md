@@ -48,6 +48,21 @@ emojis:
     lyrics: "📜"
     back: "⏮"
 
+# Make Melody use a proxy when making requests.
+# Useful if you're experiencing 429 errors.
+# See https://github.com/NerdyTechy/Melody/wiki/Proxying-Requests
+# Omit user:pass@ if your proxy does not require authentication.
+proxy:
+    enable: false
+    connectionUrl: "http://user:pass@111.111.111.111:8080"
+
+# Make Melody use a custom YouTube cookie when making requests.
+# This can help to prevent against receiving 429 rate limits from YouTube.
+# See https://github.com/NerdyTechy/Melody/wiki/YouTube-Cookies
+cookies:
+    useCustomCookie: false
+    youtubeCookie: ""
+
 ```
 
 ### Configuration Options
@@ -67,3 +82,7 @@ emojis:
 * **emojis.pause** - The emoji that will be used for the pause button on certain embeds.
 * **emojis.lyrics** - The emoji that will be used for the lyrics button on certain embeds.
 * **emojis.back** - The emoji that will be used for the back button on certain embeds.
+* **proxy.enable** - Whether Melody should use the request proxy specified.
+* **proxy.connectionUrl** - A connection URL to a HTTP proxy to proxy requests made by Melody to YouTube.
+* **cookies.useCustomCookie** - Whether Melody should use the custom cookie specified in requests.
+* **cookies.youtubeCookie** - The custom cookie Melody should use for YouTube requests. ([Learn More](https://github.com/NerdyTechy/Melody/wiki/YouTube-Cookies))
