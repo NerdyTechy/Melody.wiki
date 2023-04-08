@@ -15,3 +15,5 @@ To obtain your YouTube cookie:
 8. Copy the **entire** value of the cookie, then paste it into `youtubeCookie` in Melody's configuration file.
 9. Set `useCustomCookie` to be `true` in Melody's configuration file.
 10. Save your changes and restart the bot.
+
+If you want to stop using a session cookie with Melody or another tool, reset your password. This will make any previous session cookies invalid.
