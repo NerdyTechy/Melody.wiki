@@ -8,4 +8,4 @@ The guide below assumes you are hosting the bot with a hosting company that offe
 4. Enter Discord bot token, Discord bot client ID, and [Genius API key](https://genius.com/api-clients) into config.yml. For more information on configuration Melody, please see the [configuration guide](https://github.com/NerdyTechy/Melody/wiki/Configuration).
 5. **Optional:** Upload the [custom emojis](https://github.com/NerdyTechy/Melody/wiki/Using-Custom-Emojis) found in the `/emojis/` directory to your server, and set the IDs of the emojis in the configuration file.
 6. Install dependencies listed in package.json. You do not need to install anything listed under the `devDependencies` section.
-7. Launch bot with `node src/bot.js` or `npm run test`. (If your hosting is managed and you can't change the startup command, you should be able to set the file that is run at launch. This must be set to `src/bot.js`).
+7. Launch bot with `node dist/bot.js` or `npm run start`. (If your hosting is managed and you can't change the startup command, you should be able to set the file that is run at launch. This must be set to `dist/bot.js`).
